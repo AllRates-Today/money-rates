@@ -88,6 +88,7 @@ Without a key, the rates are free for any use, commercial included. Where you sh
 - [JavaScript SDK `@allratestoday/sdk`](https://www.npmjs.com/package/@allratestoday/sdk)
 - [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae1e76098f48191a285ac3f5ab7a83b) — ask ChatGPT for live and official central bank rates
 - [OpenAPI reference on Bump.sh](https://bump.sh/allratestoday/doc/allratestoday-api) — also on [SwaggerHub](https://app.swaggerhub.com/apis-docs/allratestoday/allratestoday-exchange-rate-central-bank-rates-api/2.2.0)
+- [Bank Exchange Rate API](https://allratestoday.com/bank-exchange-rate-api/) — live buy and sell rates from 1,200+ commercial banks in 120+ countries · [npm](https://www.npmjs.com/package/bank-exchange-rates) · [GitHub](https://github.com/AllRates-Today/bank-exchange-rates)
 
 money.js is © Open Exchange Rates, MIT. This package is an independent reimplementation of its API and is not affiliated with it.
 
